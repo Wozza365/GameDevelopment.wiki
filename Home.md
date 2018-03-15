@@ -1,3 +1,2 @@
 Useful information regarding the project
-
-How to add in a feature to the world:
+Mostly contains instructions on how to add specific objects to the game world.
