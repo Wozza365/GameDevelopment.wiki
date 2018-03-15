@@ -1,0 +1,1 @@
+Say here how to set up the new feature into the game
