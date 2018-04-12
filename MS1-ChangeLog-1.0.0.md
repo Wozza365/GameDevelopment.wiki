@@ -39,6 +39,14 @@ changes with links are ones that I need to ask devs about
 * Create sacrifice bowl
 * Added door that opens when sacrifice bool has the correct flowers inside
 * Added interact-able windows
+* Added more art assets
+* Replaced sacrifice bowl 'table' mesh with bowl mesh
+* Added water particles FX and dissolving mesh FX
+* Re-added the original starter content to the project into their own separate folder
+* Insert bronze door mesh and material
+* Created stand that the artifact with be placed in
+* Added sounds for picking up and placing artifact
+* Added ability to pick up artifact
 
 
 <a name="newfeatures"/>
@@ -86,6 +94,9 @@ changes with links are ones that I need to ask devs about
 ## Puzzle Three [WIP]
 
 ### Artifact
+
+* added collider that adds the artifact to player stores when colliding
+* artifact is placed in stand when player in range and has artifact
 
 ## HUD Prompts
 
