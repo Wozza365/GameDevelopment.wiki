@@ -87,6 +87,8 @@ changes with links are ones that I need to ask devs about
 
 # New features
 
+<a name="menu"/>
+
 ## Main and Pause Menu [WIP]
 
 * main menu map added to the project
@@ -96,10 +98,16 @@ changes with links are ones that I need to ask devs about
 
 * added game pad support
 
+<a name="doors"/>
+
 ## Doors [WIP]
 * press F to open doors
 
+<a name="windows"/>
+
 ## Windows [WIP]
+
+<a name="debt"/>
 
 ## Technical Debt [WIP]
 ### Macros
@@ -107,9 +115,13 @@ changes with links are ones that I need to ask devs about
 * read & write to text file
 * subtitle and hud prompt
 
+<a name="endgame"/>
+
 ## Endgame [WIP]
 
 * Added trigger for endgame that is activated when the game timer hits 0 or player enters a triggerbox
+
+<a name="puzzle1"/>
 
 ## Puzzle One [WIP]
 
@@ -119,11 +131,15 @@ changes with links are ones that I need to ask devs about
 
 ### Sacrifice Bowl
 
+<a name="puzzle2"/>
+
 ## Puzzle Two [WIP]
 
 ### Plant Pot
 
 ### Door with two triggers
+
+<a name="puzzle3"/>
 
 ## Puzzle Three [WIP]
 
@@ -132,14 +148,21 @@ changes with links are ones that I need to ask devs about
 * added collider that adds the artifact to player stores when colliding
 * artifact is placed in stand when player in range and has artifact
 
+<a name="hud"/>
+
 ## HUD Prompts
+
 
 ### Gamepad icon Prompts
 
 ### Subtitles
 
+<a name="art"/>
+
 ## Created Art Assets [WIP]
 
 ### Animations
+
+<a name="audio"/>
 
 ## Audio Assets [WIP]
