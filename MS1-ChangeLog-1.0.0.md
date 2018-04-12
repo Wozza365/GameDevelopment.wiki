@@ -53,7 +53,30 @@ changes with links are ones that I need to ask devs about
 * Add script to level blueprint to trigger a door animation
 * added sacrifice sound effects
 * created door blueprint with sequence that animates open
+* Deleted default starter content from assets
+* created valve model asset
+* Create blueprint that will rotate a valve when triggered
+* Game map given new layout
+* Made courtyard area thinner
+* Bugfix for object teleporting between players
+* Remove player colliding with flower assets
+* Made item pickup prompt
+* Created trapdoor
+* Update door blueprint
+* Separated maps into each puzzle, each of us can work seperately on our own map without conflicts
+* Updated flower model
+* Created an outline feature that would display any interact able object in a glowing outline when player is looking at it while in range (https://github.com/Wozza365/GameDevelopment/pull/122)
+* Added new sound library
+* Added door to new map that blocks player for puzzle one area
+* Added flowers to future map
+* Added sound effects for door grinding open and sacrifice bowl success sound effects
+* Add the hint text in the map
+* Reject incorrect flowers
+* fix scale of flowers
+* Added animation for climbing
 * 
+
+
 
 <a name="newfeatures"/>
 
