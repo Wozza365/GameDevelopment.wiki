@@ -6,6 +6,8 @@ changes with links are ones that I need to ask devs about
 [ChangeLog](#changelog)  
 [New features](#newfeatures)  
 
+<a name="headers"/>
+
 ## ChangeLog
 * Added HUD widgets for pause, menu, and settings
 * Added split screen for two cooperative players, added ability for PC player switch between the two by pressing 'K' 
@@ -21,9 +23,12 @@ changes with links are ones that I need to ask devs about
 * Imported first map mesh build into the game map
 * Added the ability for the player to climb a ladder
 
+<a name="newfeatures"/>
+
 ## New features
 
 ### Main and Pause Menu [WIP]
+
 
 
 * main menu map added to the project
