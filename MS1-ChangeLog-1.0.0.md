@@ -4,11 +4,6 @@ Welcome to the ChangeLog for the **Echoes of Time MS1 Build**
 [ChangeLog](#changelog)  
 [New features](#newfeatures)  
 
+## ChangeLog
 
-
-<a name="changelog"/>
-##ChangeLog
-
-
-<a name="newfeatures"/>
-##New features
+## New features
