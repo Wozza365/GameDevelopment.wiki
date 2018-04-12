@@ -12,3 +12,8 @@ Welcome to the ChangeLog for the **Echoes of Time MS1 Build**
 
 ### Main and Pause Menu
 
+* main menu map added to the project
+* created main menu HUD widget
+* add widget to HUD on main menu map load
+* add buttons for exiting game, 
+
