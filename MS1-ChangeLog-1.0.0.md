@@ -74,9 +74,14 @@ changes with links are ones that I need to ask devs about
 * Reject incorrect flowers
 * fix scale of flowers
 * Added animation for climbing
-* 
-
-
+* polished the game controller and keyboard
+* Added Dialog Lines
+* Added 'flair' to the main menu
+* Added flowerbed meshes for the first puzzle
+* Added post-processing to make the two timelines to look different
+* Added ladder climbing
+* Updated Gamepad prompt image
+* Modified font
 
 <a name="newfeatures"/>
 
