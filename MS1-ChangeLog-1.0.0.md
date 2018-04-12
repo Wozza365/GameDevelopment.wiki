@@ -1,12 +1,22 @@
 Welcome to the ChangeLog for the **Echoes of Time MS1 Build**
 
+changes with links are ones that I need to ask devs about
+
 ##### Table of Contents  
 [ChangeLog](#changelog)  
 [New features](#newfeatures)  
 
 ## ChangeLog
-* Added the main menu and pause menu
+* Added HUD widgets for pause, menu, and settings
 * Added split screen for two cooperative players, added ability for PC player switch between the two by pressing 'K' 
+* Added gitignore file to repository
+* created separate information for either player
+* added the ability to pick up objects by pressing 'E'
+* Fixed bug that caused player to fly by disabling collision with player and moving objects
+* Removed the FPS mesh  placeholder from the FPS starter project
+* Created blueprints for object interaction (https://github.com/Wozza365/GameDevelopment/pull/40/files)
+* Added functioning doors
+
 
 ## New features
 
@@ -15,5 +25,12 @@ Welcome to the ChangeLog for the **Echoes of Time MS1 Build**
 * main menu map added to the project
 * created main menu HUD widget
 * add widget to HUD on main menu map load
-* add buttons for exiting game, 
+* add buttons for exiting game
+
+* added game pad support
+
+### Doors [WIP]
+
+* press F to open doors
+* other door needs puzzle solved
 
