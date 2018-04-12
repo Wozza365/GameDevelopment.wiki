@@ -38,6 +38,7 @@ changes with links are ones that I need to ask devs about
 * Added sacrifice object and child flower instances
 * Create sacrifice bowl
 * Added door that opens when sacrifice bool has the correct flowers inside
+* Added interact-able windows
 
 
 <a name="newfeatures"/>
@@ -45,8 +46,6 @@ changes with links are ones that I need to ask devs about
 # New features
 
 ## Main and Pause Menu [WIP]
-
-
 
 * main menu map added to the project
 * created main menu HUD widget
@@ -56,8 +55,9 @@ changes with links are ones that I need to ask devs about
 * added game pad support
 
 ## Doors [WIP]
+* press F to open doors
 
-## press F to open doors
+## Windows [WIP]
 
 ## Technical Debt [WIP]
 ### Macros
