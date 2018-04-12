@@ -5,6 +5,17 @@ changes with links are ones that I need to ask devs about
 ##### Table of Contents  
 [ChangeLog](#changelog)  
 [New features](#newfeatures)  
+* [HUD Widgets](#menu)
+* [Doors](#doors)
+* [Windows](#windows)
+* [Technical Debt](#debt)
+* [End Game](#endgame)
+* [Puzzle 1](#puzzle1)
+* [Puzzle 2](#puzzle2)
+* [Puzzle 3](#puzzle3)
+* [HUD](#hud)
+* [Art](#art)
+* [SFX](#audio)
 
 <a name="headers"/>
 
@@ -89,7 +100,7 @@ changes with links are ones that I need to ask devs about
 
 <a name="menu"/>
 
-## Main and Pause Menu [WIP]
+## HUD Widgets [WIP]
 
 * main menu map added to the project
 * created main menu HUD widget
