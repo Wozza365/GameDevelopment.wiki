@@ -14,13 +14,13 @@ changes with links are ones that I need to ask devs about
 * added the ability to pick up objects by pressing 'E'
 * Fixed bug that caused player to fly by disabling collision with player and moving objects
 * Removed the FPS mesh  placeholder from the FPS starter project
-* Created blueprints for object interaction (https://github.com/Wozza365/GameDevelopment/pull/40/files)
 * Added functioning doors
-
+* Created technical debt macros
 
 ## New features
 
-### Main and Pause Menu
+### Main and Pause Menu [WIP]
+
 
 * main menu map added to the project
 * created main menu HUD widget
@@ -34,3 +34,7 @@ changes with links are ones that I need to ask devs about
 * press F to open doors
 * other door needs puzzle solved
 
+### Technical Debt [WIP]
+
+* object interaction macro
+* read & write to text file
