@@ -25,6 +25,20 @@ changes with links are ones that I need to ask devs about
 * Added plant pot 
 * Added door opened by two triggers
 * Added gamepad prompt
+* Added subtitles
+* Added triggerbox prefab with an index that will trigger a dialog
+* revisited game pad, implemented bug fixes
+* Inserted art assets into the game
+* Added basic animations into the game
+* Added sound assets that may be triggered when picking up objects
+* Added artifact blueprint
+* Trigger the timer countdown when artifact picked up
+* Inserted new art assets into the map
+* Trigger plant pot based on three triggers
+* Added sacrifice object and child flower instances
+* Create sacrifice bowl
+* Added door that opens when sacrifice bool has the correct flowers inside
+
 
 <a name="newfeatures"/>
 
@@ -49,6 +63,7 @@ changes with links are ones that I need to ask devs about
 ### Macros
 * object interaction macro
 * read & write to text file
+* subtitle and hud prompt
 
 ## Endgame [WIP]
 
@@ -58,14 +73,28 @@ changes with links are ones that I need to ask devs about
 
 ### Door opens when bowl is filled correctly
 
+### Sacrifice Object
+
+### Sacrifice Bowl
+
 ## Puzzle Two [WIP]
 
 ### Plant Pot
 
 ### Door with two triggers
 
+## Puzzle Three [WIP]
+
+### Artifact
+
 ## HUD Prompts
 
 ### Gamepad icon Prompts
 
 ### Subtitles
+
+## Created Art Assets [WIP]
+
+### Animations
+
+## Audio Assets [WIP]
