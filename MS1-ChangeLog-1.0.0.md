@@ -3,8 +3,8 @@ Welcome to the ChangeLog for the **Echoes of Time MS1 Build**
 changes with links are ones that I need to ask devs about
 
 ##### Table of Contents  
-[ChangeLog](#changelog)  
-[New features](#newfeatures)  
+### [ChangeLog](#changelog)  
+### [New features](#newfeatures)  
 * [HUD Widgets](#menu)
 * [Doors](#doors)
 * [Windows](#windows)
