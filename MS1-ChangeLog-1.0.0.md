@@ -47,7 +47,13 @@ changes with links are ones that I need to ask devs about
 * Created stand that the artifact with be placed in
 * Added sounds for picking up and placing artifact
 * Added ability to pick up artifact
-
+* place artifact in stand if player approaches stand with artifact
+* Added animation for unlocking a door with a key
+* created windowswing and window controller classes
+* Add script to level blueprint to trigger a door animation
+* added sacrifice sound effects
+* created door blueprint with sequence that animates open
+* 
 
 <a name="newfeatures"/>
 
