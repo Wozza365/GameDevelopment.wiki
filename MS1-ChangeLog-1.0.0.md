@@ -3,7 +3,7 @@ Welcome to the ChangeLog for the **Echoes of Time MS1 Build**
 changes with links are ones that I need to ask devs about
 
 ##### Table of Contents  
-### [ChangeLog](#changelog)  
+### [Changelog](#changelog)  
 ### [New features](#newfeatures)  
 * [HUD Widgets](#menu)
 * [Doors](#doors)
@@ -19,7 +19,7 @@ changes with links are ones that I need to ask devs about
 
 <a name="headers"/>
 
-# ChangeLog
+# Changelog (See closed pull requests for completion dates)
 * Added HUD widgets for pause, menu, and settings
 * Added split screen for two cooperative players, added ability for PC player switch between the two by pressing 'K' 
 * Added gitignore file to repository
